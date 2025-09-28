@@ -1,0 +1,212 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f9;
+}
+
+div[class^="grid-"] {
+    padding: 15px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-weight: bold;
+    color: white;
+}
+.grid-header { background-color: #007bff; }
+.grid-sidebar { background-color: #28a745; }
+.grid-main { background-color: #6c757d; }
+.grid-footer { background-color: #343a40; }
+
+
+/* Part 1. Flexbox Task 0: Navigation Bar */
+
+.navbar-container {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #333;
+    padding: 10px 20px;
+    color: white;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px; 
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 0; 
+    display: block;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ffd700; 
+}
+
+.card-row-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    background-color: #ccc;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.card p {
+    flex-grow: 1; 
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.card button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+
+/* task 2*/
+
+.grid-layout-container {
+    display: grid;
+    grid-template-rows: 80px 1fr 60px;
+    grid-template-columns: 250px 1fr;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+
+    height: 600px;
+    gap: 10px;
+}
+
+.grid-header {
+    grid-area: header;
+}
+
+.grid-sidebar {
+    grid-area: sidebar;
+}
+
+.grid-main {
+    grid-area: main;
+}
+
+.grid-footer {
+    grid-area: footer;
+}
+
+/*  task3*/
+.image-gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 1fr; 
+    gap: 15px; 
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    position: relative; 
+    overflow: hidden;
+    height: 250px;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 1em;
+    font-weight: normal;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-item:hover .caption {
+    transform: translateY(0);
+}
+
+
+.sidebar-button {
+    
+    display: block; 
+    width: 80%; 
+    margin: 20px auto 0; 
+
+
+    padding: 10px 15px;
+    background-color: #ffc107; 
+    color: #343a40;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.sidebar-button:hover {
+    background-color: #e0a800; 
+}

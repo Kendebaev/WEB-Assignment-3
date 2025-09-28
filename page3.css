@@ -1,0 +1,158 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f0f5;
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column; 
+}
+
+
+.page-header {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #333;
+    padding: 15px 40px;
+    color: white;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 30px; 
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    padding: 5px 0; 
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ffcc00; 
+}
+
+
+
+.page-container {
+    flex-grow: 1; 
+    display: grid;
+    
+    grid-template-rows: 1fr auto; 
+    grid-template-areas:
+        "main"
+        "footer";
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.main-content {
+    grid-area: main;
+    display: grid;
+  
+    grid-template-columns: 2fr 1fr; 
+    gap: 30px; 
+    padding: 20px 0;
+}
+
+.projects-area {
+    padding-right: 20px;
+}
+
+.info-sidebar {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.contact-button {
+    display: block;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #0056b3;
+}
+
+
+
+.project-card {
+    display: flex;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.project-card img {
+    width: 250px; 
+    height: 180px; 
+    object-fit: cover;
+    flex-shrink: 0; 
+}
+
+.card-content {
+    flex-grow: 1;
+    padding: 15px;
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+}
+
+.card-content h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.card-content p {
+    flex-grow: 1; 
+    line-height: 1.5;
+    color: #666;
+}
+
+.project-button {
+    align-self: flex-start; 
+    padding: 8px 15px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.project-button:hover {
+    background-color: #1e7e34;
+}
+
+
+
+.page-footer {
+    grid-area: footer; 
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #aaa;
+    border-top: 1px solid #444;
+}
